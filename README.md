@@ -6,7 +6,7 @@ Tick off the heroes you've won with, log your best difficulty, keep build notes,
 
 **Live site:** https://amirapexx.github.io/Midway-Tracker/
 
-**Data as of December 21, 2026 · Patch 7.42a · all 31 heroes**
+**Data as of December 28, 2026 · Patch 7.42a · all 31 heroes**
 
 ## Features
 
