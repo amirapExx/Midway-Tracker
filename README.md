@@ -2,18 +2,19 @@
 
 A free, no-install progress tracker and guide for **Midway of Madness**, the co-op roguelite mode in Dota 2's Dark Carnival Act II event.
 
-Tick off the heroes you've won with, log your best difficulty, keep build notes, and look up hero guides and Antique recipes in one place.
+Tick off the heroes you've won with, hunt every souvenir, and look up builds and Antique recipes in one place.
 
 **Live site:** https://amirapexx.github.io/Midway-Tracker/
 
-**Data as of December 28, 2026 · Patch 7.42a · all 31 heroes**
+**Data as of December 29, 2026 · Patch 7.42a · all 31 heroes · 184 souvenirs**
 
 ## Features
 
-- **Tracker:** mark wins, count wins per hero, set your best difficulty (D1 Clown to D6 Insanity), star favorites, and write build notes. Filter by role, free/100 Cogs, or won/not won. Sorted by tier (S+, S, A, B, C).
-- **Hero Guides:** every hero with tier, meta score, roles, Strange Exchange upgrade order, top Souvenirs, the full Souvenir list, a Puppet King (D5) plan, and which Antiques the shop can offer that hero.
-- **Antique Recipes:** all 25 final Antiques plus intermediate parts, with full recipe trees, gold costs, recipe scroll prices, stats and effects. Search by name or part, or filter by hero.
-- **Backup:** export or import your progress as a file or text, and download the whole tracker as a single offline HTML file.
+- **🏆 Souvenir Hunter:** upload a screenshot of the in-game "Collect every souvenir" panel and the tracker recognises the icons automatically (fully in your browser, nothing is uploaded). It shows which of the 184 souvenirs you still miss — hero-exclusive (red) vs shared (blue) — and ranks **all 31 heroes** by how good they are for your remaining hunt, with a clear best next pick and a suggested run sequence. Progress history shows your pace. Remember: a souvenir only counts if you defeat the first boss in that run.
+- **Tracker:** mark wins, best difficulty (D1 Clown to D6 Insanity), build notes, next-hero suggestion, copy progress. Filter and sort by tier/meta.
+- **Builds:** published item builds for **all 31 heroes** — 6 core items, key souvenirs and play notes, with search and role filters.
+- **Antique Recipes:** all 25 final Antiques plus intermediate parts, recipe trees, gold costs, stats and effects.
+- **Backup:** export/import your progress, or download the whole tracker as a single offline HTML file.
 
 Progress is saved in your browser (`localStorage`). Nothing is sent anywhere.
 
@@ -21,25 +22,12 @@ Progress is saved in your browser (`localStorage`). Nothing is sent anywhere.
 
 Open the live site above, or download `index.html` and open it in any browser. It's a single file with no install and no dependencies.
 
-## Editing
-
-Everything, including the code and all game data, is inside `index.html`. Open it in any text editor (Notepad, VS Code) and use Ctrl+F to find:
-
-- `window.DATA`: heroes, roles and Souvenirs
-- `window.TIERS`: the tier list
-- `window.AN`: Antique recipes, costs, effects and hero pools
-- `window.D5`: Puppet King (D5) plans
-- `window.SX`: Strange Exchange order per hero
-
-Midway of Madness is a live event, so tiers, scores and pools change with patches and hotfixes. Corrections and pull requests are welcome.
-
 ## Sources
 
-- [midwaymadness.org](https://midwaymadness.org): tier list, hero pages, Strange Exchange priorities, Antique recipes and costs.
-- [dotaflix.com.br](https://www.dotaflix.com.br/en/guias/antiguidades-midway-of-madness-receitas): per-hero Antique pools, taken from the game files.
-- Item builds for some heroes come from community guides (esports.gg).
+- [midwaymadness.org](https://midwaymadness.org) — meta scores, tiers, builds, souvenir pools
+- [esports.gg](https://esports.gg) — hero builds
 
-Thanks to the people who maintain those sites. Tier rankings are their community-based ratings, not official numbers.
+Midway of Madness is a live event, so tiers, scores and pools change with patches. Corrections and pull requests are welcome.
 
 ## Disclaimer
 
